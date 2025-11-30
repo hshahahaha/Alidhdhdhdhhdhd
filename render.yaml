@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: telegram-card-checker-bot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python telegram_bot_simplified.py
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: AUTHORIZED_USER_ID
+        sync: false
